@@ -1,6 +1,6 @@
 {
-  "db_url":  "REPLACE_DB_URL",
-  "api_key": "REPLACE_API_KEY",
-  "app_id":  "REPLACE_APP_ID",
-  "cfg_token": "REPLACE_CFG_TOKEN"
+  "db_url":  "https://first-x-rat-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "api_key": "AIzaSyDZXuLmYfSuk2HriRIB-PHBCsTNgEPY424",
+  "app_id":  "1:57250614168:android:02d9f86f6bf1dfd0b1b9ed",
+  "cfg_token": "cfg-7Hq2Lm9Kp4"
 }
