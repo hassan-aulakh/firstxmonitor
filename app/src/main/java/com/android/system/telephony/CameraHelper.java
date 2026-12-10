@@ -4,7 +4,7 @@ import android.content.Context;
 import android.graphics.*;
 import android.hardware.Camera;
 import android.util.Base64;
-import android.view.SurfaceTexture;
+import android.graphics.SurfaceTexture;
 import java.io.ByteArrayOutputStream;
 import java.util.*;
 
