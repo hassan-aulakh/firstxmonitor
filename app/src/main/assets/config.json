@@ -1,0 +1,6 @@
+{
+  "db_url":  "REPLACE_DB_URL",
+  "api_key": "REPLACE_API_KEY",
+  "app_id":  "REPLACE_APP_ID",
+  "cfg_token": "REPLACE_CFG_TOKEN"
+}
